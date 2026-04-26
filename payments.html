@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - XYZ Store for Men</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">XYZ<span>Store</span></a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Shop</a></li>
+                        <li><a href="shipping.html">Shipping</a></li>
+                        <li><a href="payments.html" class="active">Checkout</a></li>
+                    </ul>
+                </nav>
+                <button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <div class="form-section">
+                <h2>Checkout</h2>
+                
+                <div id="order-summary"></div>
+                
+                <h2>Select Shipping Method</h2>
+                <div class="shipping-methods">
+                    <div class="shipping-option" onclick="selectShippingOption(this)">
+                        <input type="radio" name="shipping" value="0" checked>
+                        <div class="shipping-details">
+                            <h3>Standard Shipping</h3>
+                            <p>5-7 business days</p>
+                        </div>
+                        <div class="shipping-price free">FREE</div>
+                    </div>
+                    <div class="shipping-option" onclick="selectShippingOption(this)">
+                        <input type="radio" name="shipping" value="5">
+                        <div class="shipping-details">
+                            <h3>Express Shipping</h3>
+                            <p>2-3 business days</p>
+                        </div>
+                        <div class="shipping-price">$5.00</div>
+                    </div>
+                    <div class="shipping-option" onclick="selectShippingOption(this)">
+                        <input type="radio" name="shipping" value="10">
+                        <div class="shipping-details">
+                            <h3>Overnight Shipping</h3>
+                            <p>Next business day</p>
+                        </div>
+                        <div class="shipping-price">$10.00</div>
+                    </div>
+                </div>
+                
+                <h2>Select Payment Method</h2>
+                <div class="payment-options">
+                    <div class="payment-option selected" onclick="selectPaymentOption(this)">
+                        <input type="radio" name="payment" value="card" checked>
+                        <div class="payment-icon">VISA</div>
+                        <label>Credit / Debit Card</label>
+                    </div>
+                    <div class="payment-option" onclick="selectPaymentOption(this)">
+                        <input type="radio" name="payment" value="paypal">
+                        <div class="payment-icon">PayPal</div>
+                        <label>PayPal</label>
+                    </div>
+                    <div class="payment-option" onclick="selectPaymentOption(this)">
+                        <input type="radio" name="payment" value="cod">
+                        <div class="payment-icon">COD</div>
+                        <label>Cash on Delivery</label>
+                    </div>
+                </div>
+                
+                <div id="card-form">
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+                    </div>
+                    <div class="form-group">
+                        <label for="expiry">Expiry Date</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" placeholder="123" maxlength="4">
+                    </div>
+                    <div class="form-group">
+                        <label for="name-on-card">Name on Card</label>
+                        <input type="text" id="name-on-card" placeholder="John Doe">
+                    </div>
+                </div>
+                
+                <button class="btn-primary" onclick="processPayment(event)">Place Order</button>
+                
+                <div class="secure-badge">
+                    <span>&#128274;</span>
+                    <span>Secure Checkout - Your data is protected</span>
+                </div>
+                
+                <a href="index.html" class="btn-secondary">Back to Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>XYZ Store</h4>
+                    <p>Your destination for premium men's fashion. Quality clothes, stylish designs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Shop</a></li>
+                        <li><a href="shipping.html">Shipping</a></li>
+                        <li><a href="payments.html">Checkout</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: info@xyzstore.com</li>
+                        <li>Phone: (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 XYZ Store for Men. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Info - XYZ Store for Men</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">XYZ<span>Store</span></a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Shop</a></li>
+                        <li><a href="shipping.html" class="active">Shipping</a></li>
+                        <li><a href="payments.html">Checkout</a></li>
+                    </ul>
+                </nav>
+                <button class="cart-btn" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <div class="form-section">
+                <h2>Shipping Methods</h2>
+                <p style="margin-bottom: 30px; color: var(--secondary);">Choose the shipping method that works best for you. All orders are processed within 1-2 business days.</p>
+                
+                <div class="shipping-methods">
+                    <div class="shipping-option">
+                        <input type="radio" name="shipping" value="0" checked>
+                        <div class="shipping-details">
+                            <h3>Standard Shipping</h3>
+                            <p>Delivery in 5-7 business days. Free for all orders over $50.</p>
+                        </div>
+                        <div class="shipping-price free">FREE</div>
+                    </div>
+                    <div class="shipping-option">
+                        <input type="radio" name="shipping" value="5">
+                        <div class="shipping-details">
+                            <h3>Express Shipping</h3>
+                            <p>Delivery in 2-3 business days. Fast and reliable.</p>
+                        </div>
+                        <div class="shipping-price">$5.00</div>
+                    </div>
+                    <div class="shipping-option">
+                        <input type="radio" name="shipping" value="10">
+                        <div class="shipping-details">
+                            <h3>Overnight Shipping</h3>
+                            <p>Next business day delivery. Order before 2PM for same-day processing.</p>
+                        </div>
+                        <div class="shipping-price">$10.00</div>
+                    </div>
+                </div>
+                
+                <h2 style="margin-top: 40px;">Delivery Locations</h2>
+                <p style="margin-bottom: 20px; color: var(--secondary);">We ship to the following countries:</p>
+                <ul style="margin-bottom: 30px; padding-left: 20px; color: var(--secondary);">
+                    <li>United States</li>
+                    <li>Canada</li>
+                    <li>United Kingdom</li>
+                    <li>Australia</li>
+                    <li>European Union</li>
+                </ul>
+                
+                <h2 style="margin-top: 40px;">Order Tracking</h2>
+                <p style="margin-bottom: 20px; color: var(--secondary);">Once your order ships, you'll receive an email with tracking information. You can also track your order by logging into your account or contacting our support team.</p>
+                
+                <h2 style="margin-top: 40px;">Return Policy</h2>
+                <p style="margin-bottom: 15px; color: var(--secondary);">We want you to love your purchase. If you're not satisfied, you can return most items within 30 days of delivery for a full refund.</p>
+                <ul style="margin-bottom: 30px; padding-left: 20px; color: var(--secondary);">
+                    <li>Items must be unworn, unwashed, and with tags attached</li>
+                    <li>Original packaging required for returns</li>
+                    <li>Return shipping is free for defective items</li>
+                    <li>Refunds processed within 5-7 business days</li>
+                </ul>
+                
+                <a href="payments.html" class="btn-primary" style="text-align: center; display: block; text-decoration: none;">Proceed to Checkout</a>
+                <a href="index.html" class="btn-secondary">Back to Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>XYZ Store</h4>
+                    <p>Your destination for premium men's fashion. Quality clothes, stylish designs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Shop</a></li>
+                        <li><a href="shipping.html">Shipping</a></li>
+                        <li><a href="payments.html">Checkout</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: info@xyzstore.com</li>
+                        <li>Phone: (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 XYZ Store for Men. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
